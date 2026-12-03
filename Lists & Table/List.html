@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List</title>
+</head>
+<body>
+    <h3>Types of Lists:</h3> 
+    <ol style = "color:cadetblue; background-color:lightgray;">
+        <li>Ordered list</li>
+        <li>UnOrdered list</li>
+        <li>Definition list</li>
+    </ol>
+    <div>
+    <h4>Ordered List</h4>
+
+    <ol>
+        <li>This is one</li>
+        <li>This is two</li>
+        <li>This is three</li>
+        <li>This is four</li>
+    </ol>
+
+    <ol type="A">
+        <li>One</li>
+        <li>Two</li>
+        <li>Three</li>
+        <li>Four</li>
+    </ol>
+
+    <ol type ="a">
+        <li>Five</li>
+        <li>Six</li>
+        <li>Seven</li>
+        <li>Eight</li>
+    </ol>
+
+    <ol type="I">
+        <li>Nine</li>
+        <li>Ten</li>
+        <li>Eleven</li>
+        <li>Twelve</li>
+    </ol>
+
+    <ol type="i" start="5"> <!-- This format is best practice-->
+        <li>Thirteen</li>
+        <li>Fourteen</li>
+        <li>Fifteen</li>
+        <li>Sixteen</li>
+    </ol>
+    <ol start="3" type="1">
+        <li>Seventeen</li>
+        <li>Eighteen</li>
+        <li>Nineteen</li>
+        <li>Twenty</li>
+    </ol>
+
+    <ol reversed>
+        <li>hi</li>
+        <li>hello</li>
+        <li>how are you</li>
+        <li>good</li>
+    </ol>
+
+    <ol reversed start="10">
+        <li>hi</li>
+        <li>hello</li>
+        <li>how are you</li>
+        <li>good</li>
+    </ol>
+    
+    <ol type="A" start="2" reversed style="color:blue; background-color:yellow">
+        <li style="color:red">hi</li>
+        <li>hello</li>
+        <li>how are you</li>
+        <li>good</li>
+    </ol>
+
+    </div>
+    <div>
+        <h3>UnOrdered List</h3>
+        <h4>Default(disc)</h4>
+        <ul>
+            <li>circle</li>
+            <li>square</li>
+            <li>disc(default)</li>
+            <li>none</li>
+        </ul>
+
+        <h4>circle</h4>
+        <ul type="circle" style="color:blue; background-color:yellow">
+            <li>Five</li>
+            <li>Six</li>
+            <li style="color:violet">Seven</li>
+            <li>Eight</li>
+        </ul>
+        <h4>square</h4>
+        <ul type="square">
+            <li>Nine</li>
+            <li>Ten</li>
+            <li>Eleven</li>
+            <li>Twelve</li>
+        </ul>
+        <h4>disc</h4>
+        <ul type="disc">    
+            <li>Thirteen</li>
+            <li>Fourteen</li>
+            <li>Fifteen</li>
+            <li>Sixteen</li>
+        </ul>
+        <h4>none</h4>
+        <ul type ="none">
+            <li>Seventeen</li>
+            <li>Eightteen</li>
+            <li>Nineteen</li>
+            <li>Twenty</li>
+        </ul>
+    </div>
+
+    <div>
+        <h3>Practice: </h3>
+        <ol>
+            <li>Nested Ordered List</li>
+            <ol>
+                <li>Frontend</li>
+                <ol type="a">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ol>
+                <li>Backend</li>
+                <ol type="a">
+                    <li>Node.js</li>
+                    <li>Python</li>
+                </ol>
+            </ol>
+
+            <li>Nested Unordered List</li>
+            <ul type = "disc">
+                <li>Fruits</li>
+                <ul type = "circle">
+                    <li>Apple</li>
+                    <li>Banana</li>
+                    <ul type = "square">
+                        <li>Robusta</li>
+                        <li>Caendish</li>
+                    </ul>
+                </ul>
+                <li>Vegetables</li>
+                <ul type = "circle">
+                    <li>Carrot</li>
+                    <li>Potato</li>
+                </ul>
+            </ul>
+            <li>Unordered List inside Ordered List</li>
+            <ol>
+                <li>Languages</li>
+                <ul type="disc">
+                    <li>Java</li>
+                    <li>Python</li>
+                </ul>
+                <li>Databases</li>
+                <ul type="disc">
+                    <li>MySQL</li>
+                    <li>MongoDB</li>
+                </ul>
+            </ol>
+            <li>Ordered List inside Unordered List</li>
+            <ul type="disc">
+                <li>Make tea</li>
+                <ol type="1">
+                    <li>Boil water</li>
+                    <li>Add tea leaves</li>
+                    <li>Pour into cup</li>
+                </ol>
+                <li>Make coffee</li>
+                <ol type="1">   
+                    <li>Boil water</li>
+                    <li>Add coffee powder</li>
+                </ol>
+            </ul>
+        </ol>
+
+    </div>
+
+    <div>
+        <dl>
+            <dt>Data Term(DT)</dt>
+            <dd>Data Definition(DD)</dd>
+            <dt>CSS</dt>
+            <dd>This is CSS</dd>
+        </dl>
+    </div>
+    <p> menu list</p>
+
+    <p><b><u>Notes:</u></b> <br>
+        -We can add color to list items by using the style attribute<br>
+        -By Default, ordered lists are numbered like 1, 2, 3, 4,
+        while unordered lists use bullet points<br>
+        -Type can be anything but start should be a number<br>
+        -In ordered list, we can reverse the type of list by using the reversed attribute 
+        however if the given number which is less than a list item, 
+        it will take a negative value because there is no character available below.<br>
+        -We can also change the color and background color of the list item using the style attribute 
+        in both ordered and unordered lists in list type and inside the list.<br>
+        -In unordered list, we can use the type attribute to change the bullet points 
+        to circle, square, disc(default), and none.<br>
+
+        -For nested list, type can be automatically changed by the browser but we can also 
+        change it manually(override) in unordered lists.<br>
+        -For nested list, type can not be automatically changed by the browser in ordered lists 
+        but we can also change it manually in ordered lists using type andstart attribute<br>
+        -We can also use the ordered list inside the unordered list and vice versa.<br>
+        
+    </p>
+</body>
+</html>
