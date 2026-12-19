@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h3>Course Registration Form</h3>    
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="">First Name</label>
+        <input type="text" placeholder="Ex:Enter your name"><br>
+
+        <label for="">Surname</label>
+        <input type="text" placeholder="Ex:Enter your Father name"><br>
+
+        <label for="">Mobile Number</label>
+        <input type="tel" placeholder="Ex:+91 9876543210"><br>
+
+        <label for="">Email</label>
+        <input type="email" placeholder="Ex:mailid@gmail.com"><br>
+
+        <label for="">Password</label>
+        <input type="password" placeholder="MIN 5 characters"><br>
+
+        <label for="">Confirm Password</label>
+        <input type="password" placeholder="MIN 5 characters"><br>
+
+        <label for="">DOB</label>
+        <input type="date"><br>
+
+        <label for="">Gender</label>
+        <input type="radio" name="gender" value="male" > Male
+        <input type="radio" name="gender" value="female" checked> Female
+        <input type="radio" name="gender" value="custom" > Custom<br> 
+
+        <label for="">Select State</label>
+        <select id="state" value="state">
+            <option value="andhra">AP</option>
+            <option value="kerala" selected>Kerala</option>
+            <option value="tamilnadu">Tamiladu</option>
+            <option value="bglr">Bengaluru</option>
+        </select><br>
+        
+        <label for="">Upload Picture</label>
+        <input type="file"><br>
+
+        <button>SUBMIT</button>
+    </fieldset>
+
+    <fieldset>
+        <legend>Course Details</legend>
+
+        <label>Select Course</label>
+        <select id="course" value="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="core jave" selected>CORE JAVA</option>
+            <option value="sql">SQL</option>
+            <option value="aptitude">Aptitude</option>
+        </select><br>
+
+        <label>Delivery mode</label>
+        <input type="checkbox" name="d_mode" value="online" checked>ONLINE
+        <input type="checkbox" name="d_mode" value="offline">OFFLINE<br>
+
+        <label>Comments</label><br>
+        <textarea></textarea><br>
+
+        <input type="submit">
+
+    </fieldset>
+</body>
+</html>
