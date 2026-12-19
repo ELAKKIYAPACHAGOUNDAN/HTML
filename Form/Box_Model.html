@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box_Model</title>
+    <style>
+        form{
+            /*content-actual text*/
+            width:200px;
+            height:25px;
+            background-color: blue;
+            color:red;
+
+            /*space between actual text and border*/
+            padding: 15px;
+            padding-bottom: 15px;
+            padding-top: 15px;
+            padding-left: 15px;
+            padding-right: 15px;
+
+            /*Line around padding*/
+            border: 15px ;
+            border-color: aqua;
+            border-width: 15px;
+            border-style: solid;
+            
+            /*space outside the border, pushing the other elemets away*/
+            margin-top: 15px;
+            margin-right: 15px;
+            margin-bottom: 15px;
+            margin-left: 15px;            
+            /*
+            above - method-1 for margin;
+            
+            method-2:
+            margin: 10px;                  all four sides 
+            margin: 10px 20px;             top-bottom | left-right 
+            margin: 10px 20px 30px 40px;   top | right | bottom | left*/
+
+        }
+    </style>
+</head>
+<body>
+    <h3>Box Model</h3>
+    <form>
+        <label>Actual Content</label>
+    </form>
+</body>
+</html>
